@@ -1,7 +1,7 @@
 # Ex10 Count the Number of Nodes in the Left Subtree of a Binary Tree
-## DATE : 10/11/2025
-## Developed by: VARSHA A
-## RegisterNumber: 212223220121
+
+## Developed by: SUCHITRA NATH
+## RegisterNumber: 212223220112
 ## AIM:
 To design and implement a java program that constructs a binary tree from given level order input and counts the number of nodes present in the left subtree of the root node
 
